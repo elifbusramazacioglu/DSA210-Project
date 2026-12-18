@@ -26,3 +26,62 @@ This project interests me because I am trying to manage my spending habits bette
 ## Research Question
 
 How are daily temperature and step count associated with my personal spending behavior?
+
+
+---
+
+## Dataset
+
+The project will combine three types of data covering the period from November 1, 2025, to November 1, 2026.
+
+### 1. Physical Activity Data (Apple Health)
+
+My personal physical activity data was exported from the Apple Health application. The original XML file was converted into CSV format to obtain my daily step counts.
+
+- Date
+- Daily Step Count
+
+### 2. Financial Data (Credit Card and Revolut)
+
+My personal financial data consists of credit card statements and transaction records from my Revolut account. I mainly used my credit card while living in Türkiye and my Revolut account during my Erasmus period in Europe.
+
+Both datasets will be combined to analyze my spending habits throughout the selected period.
+
+- Transaction Date
+- Transaction Description
+- Transaction Amount
+- Currency
+
+During data preprocessing, different currencies will be converted into a common currency, and the following variables will be calculated:
+
+- Daily Total Spending
+- Daily Transaction Count
+
+### 3. Temperature Data
+
+Daily average temperature data will be collected according to the dates and cities where I was located during the selected period.
+- Date
+- City
+- Country
+- Daily Average Temperature (°C)
+
+All datasets will be cleaned and merged based on their dates to create a daily dataset for the analysis.
+
+---
+
+## Hypotheses
+
+### 1. Step Count and Personal Spending
+
+- H0: There is no positive correlation between my daily step count and daily spending.
+- H1: There is a significant positive correlation between my daily step count and daily spending.
+
+### 2. Temperature and Personal Spending
+
+- H0: There is no correlation between daily temperature and my daily spending.
+- H1: There is a correlation between daily temperature and my daily spending.
+
+### 3. Temperature and Step Count
+
+- H0: There is no correlation between daily temperature and my daily step count.
+- H1: There is a correlation between daily temperature and my daily step count.
