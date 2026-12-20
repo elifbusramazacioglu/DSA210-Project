@@ -27,6 +27,24 @@ This project interests me because I am trying to manage my spending habits bette
 
 How are daily temperature and step count associated with my personal spending behavior?
 
+---
+
+## Hypotheses
+
+### 1. Step Count and Personal Spending
+
+- H0: There is no positive correlation between my daily step count and daily spending.
+- H1: There is a significant positive correlation between my daily step count and daily spending.
+
+### 2. Temperature and Personal Spending
+
+- H0: There is no correlation between daily temperature and my daily spending.
+- H1: There is a correlation between daily temperature and my daily spending.
+
+### 3. Temperature and Step Count
+
+- H0: There is no correlation between daily temperature and my daily step count.
+- H1: There is a correlation between daily temperature and my daily step count.
 
 ---
 
@@ -67,21 +85,3 @@ Daily average temperature data will be collected according to the dates and citi
 
 All datasets will be cleaned and merged based on their dates to create a daily dataset for the analysis.
 
----
-
-## Hypotheses
-
-### 1. Step Count and Personal Spending
-
-- H0: There is no positive correlation between my daily step count and daily spending.
-- H1: There is a significant positive correlation between my daily step count and daily spending.
-
-### 2. Temperature and Personal Spending
-
-- H0: There is no correlation between daily temperature and my daily spending.
-- H1: There is a correlation between daily temperature and my daily spending.
-
-### 3. Temperature and Step Count
-
-- H0: There is no correlation between daily temperature and my daily step count.
-- H1: There is a correlation between daily temperature and my daily step count.
