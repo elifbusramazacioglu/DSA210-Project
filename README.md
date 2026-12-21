@@ -6,7 +6,7 @@ In this project, I will analyze the correlation between daily temperature, my st
 
 I will also explore the relationship between temperature and physical activity. Since I have lived in different countries and traveled frequently during the selected period, I would like to investigate how my spending and activity patterns differ across different locations.
 
-The project will cover the period from November 1, 2025, to November 1, 2026.
+The project will cover the period from December 1, 2025, to October 31, 2026.
 
 ---
 ## Motivation
@@ -50,7 +50,7 @@ How are daily temperature and step count associated with my personal spending be
 
 ## Dataset
 
-The project will combine three types of data covering the period from November 1, 2025, to November 1, 2026.
+The project will combine three types of data covering the period from December 1, 2025, to October 31, 2026.
 
 ### 1. Physical Activity Data (Apple Health)
 
